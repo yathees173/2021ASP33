@@ -196,7 +196,7 @@ Crop_Drought_Gene_Expression/
 To reproduce the analysis:
 
 1. Install R and RStudio.
-2. Extract the repository and open `ICA3_Crop_Drought_Gene_Expression.Rproj` from the project root.
+2. Extract the repository and open `Crop_Drought_Gene_Expression.Rproj` from the project root.
 3. Run `source("code/00_install_packages.R")` once to install required packages.
 4. The 12 original compressed FPKM files are already supplied in `data/raw/`; the optional GEO download script is not required for the included data.
 5. Run `source("code/run_all.R")` from the project root. The pipeline prepares the matrix, creates exploratory figures, performs both `limma` contrasts, records session information and renders the report.
